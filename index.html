@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#07141d" />
+    <meta name="description" content="Murder Drones 3D ULTRA V3 — исследуй ледяной Copper 9." />
+    <title>Murder Drones 3D ULTRA V3</title>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="loading" class="loading"><div class="loader-mark">MD</div><div class="load-copy"><b>ЗАПУСК СИСТЕМЫ</b><span>Загрузка Copper 9 <i></i></span></div></div>
+    <div class="vignette"></div>
+    <header class="topbar"><a class="brand" href="#" aria-label="Murder Drones"><span class="brand-icon">MD</span><span>MURDER DRONES<small>3D ULTRA <b>V3</b></small></span></a><div class="top-center"><span class="live-dot"></span> COPPER 9 <i>/</i> СЕВЕРНЫЙ СЕКТОР</div><button class="icon-btn map-btn" id="mapBtn" aria-label="Карта">⌖</button><button class="icon-btn" id="soundBtn" aria-label="Звук">◖</button><button class="icon-btn" id="settingsBtn" aria-label="Настройки">⚙</button></header>
+    <main class="hud">
+      <section class="mission-card glass"><div class="eyebrow"><span class="eyebrow-line"></span> АКТИВНОЕ ЗАДАНИЕ <span class="quest-dot"></span></div><h1>Сигнал из<br><em>подлёдной станции</em></h1><p id="questText">Найди источник сигнала у заброшенной лаборатории.</p><div class="quest-progress"><span id="progressFill"></span></div><div class="quest-foot"><span id="questCount">ЭТАП 01 <b>/ 03</b></span><span>НАГРАДА <b>240 XP</b></span></div></section>
+      <div class="location"><div class="location-mark">⌖</div><div><span>ТЕКУЩАЯ ЛОКАЦИЯ</span><b id="locationName">КРИО-ПЛОЩАДЬ</b></div></div>
+      <section class="character-card glass"><div class="char-top"><div><div class="eyebrow">АКТИВНЫЙ ДРОН</div><h2 id="charName">UZI</h2><span class="char-type" id="charType">DISSASSEMBLY DRONE · REBEL</span></div><div class="char-avatar" id="charAvatar"><span>U</span><i></i></div></div><div class="stat-label"><span>СИНХРОНИЗАЦИЯ</span><b id="syncValue">84%</b></div><div class="stat-bar"><i id="syncBar"></i></div><button class="switch-btn" id="switchBtn">⇄ <span>СМЕНИТЬ ПЕРСОНАЖА</span></button></section>
+      <div class="world-hint" id="worldHint"><span class="hint-key">E</span><span>Взаимодействовать</span></div>
+      <div class="toast" id="toast"></div>
+      <div class="crosshair"><i></i><i></i><i></i><i></i></div>
+      <section class="controls"><div class="move-pad" id="movePad"><div class="pad-ring"><div class="pad-stick" id="padStick"></div></div><span class="pad-label">ДВИЖЕНИЕ</span></div><div class="center-controls"><button class="action-btn dash" id="dashBtn"><span>»</span><small>РЫВОК</small></button><button class="action-btn fly" id="flyBtn"><span class="wing-glyph">⌁</span><small>ПОЛЁТ</small></button></div><div class="right-controls"><button class="action-btn jump" id="jumpBtn"><span>↑</span><small>ПРЫЖОК</small></button><button class="interact-btn" id="interactBtn"><span>◉</span><small>ДЕЙСТВИЕ</small></button></div></section>
+      <div class="bottom-status"><span class="status-pip"></span><span id="statusText">СИСТЕМЫ СТАБИЛЬНЫ</span><span class="coords" id="coords">X 004 · Z 018</span></div>
+      <div class="desktop-help">WASD — движение <i>·</i> мышь — обзор <i>·</i> SPACE — прыжок/полёт <i>·</i> E — действие</div>
+    </main>
+    <div class="modal hidden" id="modal"><div class="modal-panel glass"><button class="modal-close" id="modalClose">×</button><div class="eyebrow" id="modalEyebrow">СИСТЕМА</div><h2 id="modalTitle">Выбери персонажа</h2><div id="modalBody"></div></div></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
